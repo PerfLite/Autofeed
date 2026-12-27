@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.autofeed.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "InventoryScreenMixin",
+    "ContainerScreenMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
