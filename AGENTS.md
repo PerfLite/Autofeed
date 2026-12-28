@@ -31,6 +31,9 @@
 - `capability/FoodSlotAttachment.java` — attachment на базе `ItemStackHandler` (1 слот) для хранения еды игрока с проверкой `getFoodProperties`.
 - `capability/FoodSlotProvider.java` — регистрация `EntityCapability` (`FOOD_SLOT`) для доступа к слоту еды игрока.
 
+#### Клиент (`client/`)
+- `client/FoodSlotConfig.java` — клиентский JSON-конфиг позиции вкладки (`autofeed-client.json`: сторона `TOP`/`BOTTOM`/`LEFT`/`RIGHT` и смещение вдоль края).
+
 #### События (`event/`)
 - `event/FoodSlotEvents.java` — автоматическое поедание по таймеру (`PlayerTickEvent.Post`), копирование слота при смерти (`PlayerEvent.Clone`) и синхронизация при входе (`PlayerEvent.PlayerLoggedInEvent`).
 
